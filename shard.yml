@@ -1,0 +1,8 @@
+name: tempo_map
+version: 0.1.0
+description: Convert between beats and seconds for music whose tempo changes
+authors:
+  - Mixbeatly
+crystal: ">= 1.0.0"
+license: MIT
+homepage: https://mixbeatly.com/
